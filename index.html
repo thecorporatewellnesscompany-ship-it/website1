@@ -1,0 +1,454 @@
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Corporate Wellness Works | Performance Engineering</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Inter Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <style>
+        /* Custom colors mapping */
+        .bg-primary { background-color: #264653; }
+        .text-primary { color: #264653; }
+        .bg-accent { background-color: #F5B041; }
+        .text-accent { color: #F5B041; }
+        body { font-family: 'Inter', sans-serif; }
+        .section-padding { padding-top: 5rem; padding-bottom: 5rem; }
+
+        /* Custom styles for the table to ensure responsiveness */
+        .responsive-table th, .responsive-table td {
+            padding: 0.75rem;
+            text-align: left;
+            border-bottom: 1px solid rgba(245, 176, 65, 0.3);
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Header & Navigation -->
+    <header class="bg-primary shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo/Brand Name -->
+                <div class="flex-shrink-0">
+                    <a href="#" class="text-2xl font-bold text-white tracking-wider">
+                        Corporate Wellness Works<span class="text-accent"></span>
+                    </a>
+                </div>
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="#what-we-do" class="text-white hover:text-accent px-3 py-2 rounded-md text-sm font-medium transition duration-150">What We Do</a>
+                        <a href="#process" class="text-white hover:text-accent px-3 py-2 rounded-md text-sm font-medium transition duration-150">Our Process</a>
+                        <a href="#services" class="text-white hover:text-accent px-3 py-2 rounded-md text-sm font-medium transition duration-150">Our Services</a>
+                        <a href="#about" class="text-white hover:text-accent px-3 py-2 rounded-md text-sm font-medium transition duration-150">About Us</a>
+                        <a href="#contact" class="bg-accent text-primary px-4 py-2 rounded-full text-sm font-semibold hover:bg-white transition duration-150">Contact Us</a>
+                    </div>
+                </nav>
+                <!-- Mobile Menu Button (Hamburger) -->
+                <button id="mobile-menu-btn" class="md:hidden p-2 rounded-md text-white hover:text-accent focus:outline-none focus:ring-2 focus:ring-inset focus:ring-white" aria-controls="mobile-menu" aria-expanded="false">
+                    <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu (Hidden by default) -->
+        <div class="md:hidden hidden" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 text-center">
+                <a href="#what-we-do" class="text-white hover:bg-accent hover:text-primary block px-3 py-2 rounded-md text-base font-medium">What We Do</a>
+                <a href="#process" class="text-white hover:bg-accent hover:text-primary block px-3 py-2 rounded-md text-base font-medium">Our Process</a>
+                <a href="#services" class="text-white hover:bg-accent hover:text-primary block px-3 py-2 rounded-md text-base font-medium">Our Services</a>
+                <a href="#about" class="text-white hover:bg-accent hover:text-primary block px-3 py-2 rounded-md text-base font-medium">About Us</a>
+                <a href="#contact" class="bg-accent text-primary block px-3 py-2 rounded-md text-base font-medium mt-2">Contact Us</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-primary section-padding py-44 md:py-72 text-white relative overflow-hidden">
+        <!-- Hero Image Overlay -->
+        <div class="absolute inset-0 z-0 opacity-20">
+            <img src="pic1.jpg" 
+                 alt="Image of a business team achieving peak performance" 
+                 class="w-full h-full object-cover object-[50%_40%]" 
+                 onerror="this.style.display='none'">
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+            <h1 class="text-4xl md:text-6xl font-extrabold mb-4 leading-tight">
+                Movement <span class="text-accent"> Nutrition </span> Recovery
+            </h1>
+            <p class="text-xl md:text-2xl mb-8 opacity-90 max-w-4xl mx-auto">
+                Stop managing burnout. Start engineering human capacity.
+            </p>
+            <a href="#process" class="bg-accent text-primary text-lg font-bold py-3 px-8 rounded-full shadow-xl hover:bg-white hover:shadow-2xl transition duration-300 transform hover:scale-105">
+                See Our Approach
+            </a>
+        </div>
+    </section>
+
+    <!-- 1. What Do We Do Here? -->
+    <section id="what-we-do" class="section-padding bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-bold text-primary mb-12 text-center">
+                What Do <span class="text-accent">We Do Here?</span>
+            </h2>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                <div class="lg:col-span-2">
+                    <p class="text-xl leading-relaxed mb-6">
+                        Your greatest performance challenge is the energy, focus, and resilience of your people. Traditional wellness treats health as a perk; we treat it as a Strategic Business Asset.
+                    </p>
+                    <p class="text-lg leading-relaxed mb-8 border-l-4 border-accent pl-4 italic bg-white p-4 rounded-lg shadow-md">
+                        Corporate Wellness Works is a dedicated performance partner that transforms vague wellness intentions into measurable business outcomes by mastering the core trilogy of high performance: Movement, Nutrition and Recovery.
+                    </p>
+                    <p class="text-lg leading-relaxed mb-10">
+                        We exist because we know your employees are your most valuable, yet most easily exhausted, resource. Cognitive fatigue, low energy, and poor sleep quality are costing your organization in lost productivity. We tackle these problems at the source before they escalate into burnout and absenteeism.
+                    </p>
+                </div>
+                <div class="hidden lg:block lg:col-span-1 p-4">
+                    <img src="pic2.png" 
+                         alt="Image representing focus and energy" 
+                         class="w-full h-auto object-cover rounded-xl shadow-2xl"
+                         onerror="this.style.display='none'">
+                </div>
+            </div>
+
+
+            <!-- Status Quo Table -->
+            <h3 class="text-2xl font-semibold text-primary mb-4 text-center mt-12">
+                The Us Advantage
+            </h3>
+            <div class="overflow-x-auto responsive-table mb-12 shadow-lg rounded-xl bg-white max-w-4xl mx-auto">
+                <table class="min-w-full divide-y divide-gray-200">
+                    <thead class="bg-primary text-white">
+                        <tr>
+                            <th scope="col" class="px-6 py-3 text-xs font-medium uppercase tracking-wider rounded-tl-xl">
+                                The Status Quo
+                            </th>
+                            <th scope="col" class="px-6 py-3 text-xs font-medium uppercase tracking-wider bg-accent text-primary rounded-tr-xl">
+                                Our Approach
+                            </th>
+                        </tr>
+                    </thead>
+                    <tbody class="bg-white divide-y divide-gray-200">
+                        <tr>
+                            <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-700">Reactive: Deals with illness and symptoms.</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-primary bg-yellow-50">Proactive: Builds physiological resilience.</td>
+                        </tr>
+                        <tr>
+                            <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-700">Fragmented: Isolated initiatives.</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-primary bg-yellow-50">Integrated: A holistic system of Movement, Nutrition, and Recovery.</td>
+                        </tr>
+                        <tr>
+                            <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-700">Unmeasured: Based solely on participation.</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-primary bg-yellow-50">Strategic: Based on ROI and data-driven impact on performance.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3 class="text-2xl font-semibold text-primary mb-6 text-center">
+                We Deliver Measurable Results in 3 Core Areas:
+            </h3>
+            <ul class="space-y-4 text-lg max-w-4xl mx-auto">
+                <li class="p-4 bg-white rounded-lg shadow flex items-start">
+                    <span class="text-accent text-2xl mr-3 font-extrabold">•</span>
+                    <p><strong>Energy Optimization:</strong> Eliminating the afternoon slump through strategic nutrition and movement.</p>
+                </li>
+                <li class="p-4 bg-white rounded-lg shadow flex items-start">
+                    <span class="text-accent text-2xl mr-3 font-extrabold">•</span>
+                    <p><strong>Focus & Clarity:</strong> Enhancing cognitive function through better sleep hygiene and brain-fueling nutrition.</p>
+                </li>
+                <li class="p-4 bg-white rounded-lg shadow flex items-start">
+                    <span class="text-accent text-2xl mr-3 font-extrabold">•</span>
+                    <p><strong>Talent Retention & Engagement:</strong> Demonstrating a tangible commitment to employee care, making it easier for your people to consistently execute the health habits they know they should be doing.</p>
+                </li>
+            </ul>
+
+            <p class="text-xl italic mt-10 text-center font-medium">
+                We ask, "Are your employees operating at peak capacity?"
+            </p>
+        </div>
+    </section>
+
+    <!-- 2. Our Process -->
+    <section id="process" class="section-padding bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-bold text-primary mb-12 text-center">
+                Our <span class="text-accent">Process</span>
+            </h2>
+
+            <div class="max-w-5xl mx-auto grid grid-cols-1 lg:grid-cols-5 gap-8">
+                <!-- Image on the left (or top on mobile) -->
+                <div class="lg:col-span-2 flex items-center justify-center p-4 order-first lg:order-none">
+                     <img src="pic3.png" 
+                         alt="Image representing strategic roadmap or process flow" 
+                         class="w-full h-auto object-cover rounded-xl shadow-2xl"
+                         onerror="this.style.display='none'">
+                </div>
+
+                <!-- Process Steps on the right -->
+                <div class="lg:col-span-3">
+                    <p class="text-xl text-center lg:text-left mb-12">
+                        We believe every company is unique and requires a unique solution. We don't just sell packages; we Customize Performance Strategy to fit your specific environment and needs.
+                    </p>
+                    <div class="grid grid-cols-1 gap-6 text-center lg:text-left">
+                        <!-- Step 1: Needs Assessment -->
+                        <div class="p-6 bg-gray-50 rounded-xl shadow-lg border-l-4 border-accent hover:shadow-xl transition duration-300">
+                            <div class="text-3xl text-accent mb-2 font-bold">1. Needs Assessment Diagnostic</div>
+                            <p class="text-gray-600">We begin with an assessment using surveys, interviews, and health data review to pinpoint your unique organizational pain points and delivery preferences.</p>
+                        </div>
+    
+                        <!-- Step 2: Custom Program Strategy -->
+                        <div class="p-6 bg-gray-50 rounded-xl shadow-lg border-l-4 border-accent hover:shadow-xl transition duration-300">
+                            <div class="text-3xl text-accent mb-2 font-bold">2. Custom Program Strategy</div>
+                            <p class="text-gray-600">We develop a tailored wellness blueprint based on your assessment results, ensuring every solution drives the necessary outcome for your company.</p>
+                        </div>
+    
+                        <!-- Step 3: Dedicated Management -->
+                        <div class="p-6 bg-gray-50 rounded-xl shadow-lg border-l-4 border-accent hover:shadow-xl transition duration-300">
+                            <div class="text-3xl text-accent mb-2 font-bold">3. Dedicated Wellness Manager</div>
+                            <p class="text-gray-600">A specialist handles all program management, promotion, and launch logistics, ensuring high participation and zero burden on your HR team.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Our Services -->
+    <section id="services" class="section-padding bg-primary text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-bold text-accent mb-12 text-center">
+                Our <span class="text-white">Services</span>
+            </h2>
+
+
+            <!-- Tiered Focus (MOVED to the top of the services content) -->
+            <div class="max-w-5xl mx-auto pt-8 mb-16">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="p-6 bg-primary/70 rounded-xl border border-accent shadow-xl">
+                        <h4 class="text-2xl font-bold text-accent mb-3">C-Suite Focused</h4>
+                        <p class="text-gray-100 mb-3">Highly personalized program targeting top-tier management who carry the heaviest cognitive load.</p>
+                        <p class="font-semibold">Personalized Coaching: Individualized sessions for customized exercise plans, strategic diet blueprints, and advanced sleep optimization protocols.</p>
+                    </div>
+                    <div class="p-6 bg-primary/70 rounded-xl border border-accent shadow-xl">
+                        <h4 class="text-2xl font-bold text-accent mb-3">Company-Wide Focused</h4>
+                        <p class="text-gray-100 mb-3">Designed to normalize healthy behaviors across the entire staff using scalable resources.</p>
+                        <p class="font-semibold">Key Deliverables:Movement & Group Classes (App/Virtual/On-Site), Engaging Workshops & Seminars, and Gamified Team Challenges.</p>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- Paragraph put in -->
+            <div class="max-w-5xl mx-auto pt-8 mb-16">
+            <p class="text-xl text-center mb-16 max-w-4xl mx-auto opacity-90">
+                Our services are built around the pillars of human performance, ensuring measurable impact across your entire organization, whether remote, hybrid, or in-office.
+            </p>
+            </div>
+
+
+
+            <!-- Service Pillars (Now appears after Tiered Focus) -->
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-10">
+                <!-- MOVE Pillar -->
+                <div class="p-8 bg-white text-gray-800 rounded-xl shadow-2xl border-b-8 border-accent">
+                    <h3 class="text-3xl font-bold text-primary mb-4 flex items-center">
+                        <span class="text-accent text-4xl mr-3"></span> Movement
+                    </h3>
+                    <p class="text-lg font-semibold mb-4">Functional Movement & Energy</p>
+                    <ul class="list-disc pl-5 space-y-2 text-gray-700">
+                        <li>Exercise focused sessions to counteract sitting and boost cerebral blood flow.</li>
+                        <li>Desk-to-Zero Protocol: Short, powerful movement programme for instant energy.</li>
+                        <li>Team Physical Challenges: Gamified activities to increase daily activity and team connection.</li>
+                    </ul>
+                </div>
+
+                <!-- FUEL Pillar -->
+                <div class="p-8 bg-white text-gray-800 rounded-xl shadow-2xl border-b-8 border-accent">
+                    <h3 class="text-3xl font-bold text-primary mb-4 flex items-center">
+                        <span class="text-accent text-4xl mr-3"></span>Nutrition
+                    </h3>
+                    <p class="text-lg font-semibold mb-4">Cognitive Clarity & Sustained Energy</p>
+                    <ul class="list-disc pl-5 space-y-2 text-gray-700">
+                        <li>"Fueling for Focus" Seminars on diet for stable mood and peak mental performance.</li>
+                        <li>Energy Audits and practical meal planning guides.</li>
+                        <li>Personalized Nutrition Coaching for specific health needs.</li>
+                    </ul>
+                </div>
+
+                <!-- RECHARGE Pillar -->
+                <div class="p-8 bg-white text-gray-800 rounded-xl shadow-2xl border-b-8 border-accent">
+                    <h3 class="text-3xl font-bold text-primary mb-4 flex items-center">
+                        <span class="text-accent text-4xl mr-3"></span>Recovery
+                    </h3>
+                    <p class="text-lg font-semibold mb-4">Sleep & Resilience Strategy</p>
+                    <ul class="list-disc pl-5 space-y-2 text-gray-700">
+                        <li>Sleep Hygiene Training on optimizing the sleep environment and rituals.</li>
+                        <li>Stress-to-Sleep transition techniques via guided mindfulness.</li>
+                        <li>Stress Management Workshop as a strategic asset to minimize burnout risk.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. About Us -->
+    <section id="about" class="section-padding bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-bold text-primary mb-12 text-center">
+                About <span class="text-accent">Us</span>
+            </h2>
+
+            <div class="max-w-4xl mx-auto grid grid-cols-1 lg:grid-cols-5 gap-8 items-center">
+                <div class="lg:col-span-3">
+                    <blockquote class="text-2xl italic mb-10 text-center lg:text-left font-medium border-x-4 border-accent px-6 py-4 bg-white shadow-md rounded-lg">
+			We are Corporate Wellness Works, a corporate wellness company founded to bridge the gap between peak professional performance and optimal health.
+		</blockquote>
+                    <p class="text-lg leading-relaxed mb-10">
+			Our company was built on a simple yet powerful realization: to successfully implement wellness, you must first understand the corporate environment. Having spent years navigating the challenges of demanding corporate careers, we experienced the daily struggles employees face. We know the stress, the long hours, and the difficulty of prioritizing health in a fast-paced work environment.
+		</p>
+
+
+
+                    <p class="text-lg leading-relaxed mb-10">
+			This foundational understanding is utilizing a combined 20 years of experience in the fitness and wellness industry.
+		</p>
+
+
+
+
+                </div>
+                 <div class="lg:col-span-2 hidden lg:block p-4">
+                    <img src="pic4.jpg" 
+                         alt="Image representing partnership and shared success" 
+                         class="w-full h-auto object-cover rounded-xl shadow-2xl"
+                         onerror="this.style.display='none'">
+                </div>
+            </div>
+
+            <div class="max-w-4xl mx-auto mt-8">
+                <h3 class="text-2xl font-semibold text-primary mb-6">The Expertise Behind Our Programs</h3>
+                <div class="space-y-8">
+                    <!-- Differentiator 1 -->
+                    <div class="flex flex-col md:flex-row items-start space-x-4 p-4 rounded-lg bg-white shadow-lg">
+                        <div class="text-4xl text-accent font-extrabold mr-4">1.</div>
+                        <div>
+                            <h4 class="text-xl font-bold text-primary mb-1">Certified Corporate Wellness Specialists:</h4>
+                            <ul class="list-disc list-inside space-y-1 text-gray-700">
+                                <li>We know how to design programs that integrate seamlessly into your business structure and deliver measurable ROI.</li>
+                                <li>Our specialized team brings over 20 years of combined experience.</li>
+
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- Differentiator 2 -->
+                    <div class="flex flex-col md:flex-row items-start space-x-4 p-4 rounded-lg bg-white shadow-lg">
+                        <div class="text-4xl text-accent font-extrabold mr-4">2.</div>
+                        <div>
+                            <h4 class="text-xl font-bold text-primary mb-1">Certified Rehab Specialists & Personal Trainers:</h4>
+                            <ul class="list-disc list-inside space-y-1 text-gray-700">
+                                <li>We provide safe, effective guidance on movement, injury prevention, and building foundational strength.</li>
+                                <li>Our programs are built on physiological science, ensuring tangible, predictable results.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- Differentiator 3 -->
+                    <div class="flex flex-col md:flex-row items-start space-x-4 p-4 rounded-lg bg-white shadow-lg">
+                        <div class="text-4xl text-accent font-extrabold mr-4">3.</div>
+                        <div>
+                            <h4 class="text-xl font-bold text-primary mb-1">Nutrition Specialists & Weight Management Experts:</h4>
+                            <ul class="list-disc list-inside space-y-1 text-gray-700">
+                                <li>We offer practical, sustainable advice to fuel performance and improve overall body composition.</li>
+                                <li>We build sustainable systems that embed healthy habits into your company’s workflow.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <p class="text-xl italic mt-10 text-center font-medium">
+                    Your employees are your athletes. We are the coaches who equip them for peak performance.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer & Contact Us -->
+    <footer id="contact" class="bg-primary pt-16 pb-8 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-bold text-accent mb-4 text-center">
+                Contact <span class="text-white">Us</span>
+            </h2>
+            <p class="text-lg text-center mb-10 opacity-80 max-w-3xl mx-auto">
+                Get in touch to schedule a strategy session.
+            </p>
+
+            <div class="flex flex-col md:flex-row justify-center items-center space-y-6 md:space-y-0 md:space-x-12 mb-12">
+                <!-- Email -->
+                <div class="text-center p-6 bg-primary/70 rounded-xl shadow-xl border border-accent">
+                    <p class="text-sm uppercase tracking-wider font-semibold text-accent mb-1">Partnership Inquiries</p>
+                    <a href="mailto:partnerships@corporatewellnessworks.com" class="text-xl font-medium hover:text-white transition duration-150">
+                        thecorporatewellnesscompany@gmail.com
+                    </a>
+                </div>
+
+                <!-- Phone -->
+                <div class="text-center p-6 bg-primary/70 rounded-xl shadow-xl border border-accent">
+                    <p class="text-sm uppercase tracking-wider font-semibold text-accent mb-1">Fastest Response</p>
+                    <a href="tel:+15551239355" class="text-xl font-medium hover:text-white transition duration-150">
+                        +973  33836373
+                    </a>
+                </div>
+            </div>
+
+            <!-- Strategy Button -->
+            <div class="text-center mb-16">
+                 <a href="#contact" class="bg-accent text-primary text-xl font-bold py-4 px-10 rounded-full shadow-2xl hover:bg-white hover:shadow-2xl transition duration-300 transform hover:scale-105">
+                    Schedule a Strategy Session
+                </a>
+            </div>
+
+            <!-- Copyright -->
+            <div class="text-center text-sm border-t border-gray-700 pt-6 mt-6">
+                &copy; <span id="current-year"></span> Corporate Wellness Works. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Mobile Menu and Footer Year -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Mobile menu toggle
+            const menuButton = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+
+            menuButton.addEventListener('click', function() {
+                const isExpanded = this.getAttribute('aria-expanded') === 'true' || false;
+                this.setAttribute('aria-expanded', !isExpanded);
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            // Set current year in footer
+            document.getElementById('current-year').textContent = new Date().getFullYear();
+
+            // Close mobile menu when a link is clicked
+            const navLinks = mobileMenu.querySelectorAll('a');
+            navLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                    menuButton.setAttribute('aria-expanded', 'false');
+                });
+            });
+        });
+    </script>
+</body>
+</html>
